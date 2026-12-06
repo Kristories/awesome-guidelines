@@ -179,6 +179,7 @@ Programming style, best practices, and coding conventions.
 ### Python
 
 - [Style Guide for Python Code](https://peps.python.org/pep-0008/) - Official Python style guide (PEP 8).
+- [GitHub Advisories GHSA Security MCP](https://www.mcpstamp.com/free-servers/github-advisories-ghsa-security-mcp/) - Open MCP server for querying GitHub security advisories during code review.
 - [Google Python Style Guide](https://google.github.io/styleguide/pyguide.html) - Python coding standards.
 - [The Hitchhiker's Guide to Python](https://docs.python-guide.org/) - Highly regarded Python best practices guide.
 
