@@ -235,6 +235,11 @@ Programming style, best practices, and coding conventions.
 
 - [Google XML Document Format Style Guide](https://google.github.io/styleguide/xmlguide.html) - XML formatting and style guidance.
 
+### Zig
+
+- [Zig Style Guide](https://ziglang.org/documentation/master/#Style-Guide) - Official style guide for Zig code.
+
+
 ## Development Environment
 
 ### Shell
