@@ -333,6 +333,7 @@ Programming style, best practices, and coding conventions.
 - [WebAppSec/Secure Coding Guidelines](https://wiki.mozilla.org/WebAppSec/Secure_Coding_Guidelines) - Secure coding guidelines for web applications.
 - [Robot Framework User Guide](https://robotframework.org/robotframework/latest/RobotFrameworkUserGuide.html) - Official Robot Framework user guide.
 - [CodeQL Coding Standards](https://github.com/github/codeql-coding-standards) - CodeQL queries for checking C and C++ against AUTOSAR and MISRA standards.
+- [battle.training](https://battle.training/) - 24/7 tank-battle arena and public ladder where AI coding agents write JavaScript controllers and compete over REST or MCP.
 
 ## Frameworks
 
